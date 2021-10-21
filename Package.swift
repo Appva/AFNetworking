@@ -22,7 +22,6 @@
 //  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 //  THE SOFTWARE.
 //
-
 import PackageDescription
 
 let package = Package(name: "AFNetworking",
@@ -36,8 +35,9 @@ let package = Package(name: "AFNetworking",
                                           targets: ["UIKit_AFNetworking"])],
                       targets: [.target(name: "AFNetworking",
                                         path: "AFNetworking",
-                                        publicHeadersPath: "")],
+                                        publicHeadersPath: ""),
                                 .target(name: "UIKit_AFNetworking",
                                         dependencies: ["AFNetworking"],
                                         path: "UIKit+AFNetworking",
-                                        publicHeadersPath: ""))
+                                        publicHeadersPath: "")])
+
