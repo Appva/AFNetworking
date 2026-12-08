@@ -1,3 +1,5 @@
+2026-12-08 - archiving this since we don't use it.
+
 <p align="center" >
   <img src="https://raw.github.com/AFNetworking/AFNetworking/assets/afnetworking-logo.png" alt="AFNetworking" title="AFNetworking">
 </p>
